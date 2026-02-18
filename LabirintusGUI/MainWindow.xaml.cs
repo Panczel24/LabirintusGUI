@@ -106,6 +106,7 @@ namespace LabirintusGUI
             {
                 MessageBox.Show(ex.Message);
             }
+
         }
     }
 }
